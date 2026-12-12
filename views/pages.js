@@ -194,7 +194,8 @@ function privacy(ctx, db) {
 <li><strong>Fan letters.</strong> The nickname, optional country and letter text you write, the member you address, the date, and a random edit code (we keep only a scrambled "hash" of it, never the code itself). Approved letters are shown publicly on the home page with your nickname and country. We do not ask for your email or real name. Please do not put personal details in a letter.</li>
 <li><strong>Technical data.</strong> When you load a page, our web server and hosting provider process your IP address and browser details to deliver the page and keep the Site secure. We also use your IP address in memory to limit repeated form submissions. We do not save it with your message.</li>
 </ul>
-<p>We do not ask you to create an account, and the Site does not use advertising or analytics trackers. The Site does not set cookies. It saves two things in your browser's local storage, on your own device: your light or dark mode choice, and, if you write a letter, that letter's edit code so you can edit it later. Neither is used to track you, and clearing your browser data removes them.</p>
+<p><strong>Advertising and analytics.</strong> The Site displays advertising through Google AdSense and loads Google Tag Manager measurement scripts. Google and its partners use cookies and similar technologies to serve ads, measure performance and, where permitted, personalise them. You can opt out of personalised advertising in <a class="link" href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Google Ads Settings</a> and manage ad partners at <a class="link" href="https://optout.aboutads.info" target="_blank" rel="noopener noreferrer">aboutads.info</a>. Where required by law, a consent notice is shown before these cookies are used.</p>
+<p>We do not ask you to create an account. The Site does not set cookies itself. It saves two things in your browser's local storage, on your own device: your light or dark mode choice, and, if you write a letter, that letter's edit code so you can edit it later. Neither is used to track you, and clearing your browser data removes them. Third-party cookies, including advertising cookies set by Google AdSense partners, are covered by the advertising section above.</p>
 
 <h2>2. Why we use it</h2>
 <ul>
@@ -207,6 +208,7 @@ function privacy(ctx, db) {
 <p>Some features load content from other companies. When that happens, your browser connects to them directly and they may receive your IP address and device details.</p>
 <ul>
 <li><strong>Google Fonts</strong> supplies the typefaces used on every page.</li>
+<li><strong>Google AdSense and Google Tag Manager.</strong> Advertising on the Site is served by Google AdSense (publisher ID ca-pub-7898637148411541) and site usage is measured with Google Tag Manager. These services may set cookies on your browser; see the advertising section above for opt-out choices.</li>
 <li><strong>YouTube.</strong> Video previews may be loaded from YouTube's image servers. Video players, including the 50-second previews on the home page, are loaded only after you click play, using YouTube's privacy-enhanced mode.</li>
 <li><strong>Streaming services and stores</strong> (for example Spotify, Weverse Shop and Shopify stores). When you click an outbound link you leave this Site, and that service's own privacy policy applies.</li>
 </ul>
@@ -238,7 +240,7 @@ function privacy(ctx, db) {
 </article></div></section>`;
   return {
     title: 'Privacy Policy | ARMY Hub',
-    description: 'How ARMY Hub handles personal information: what the contact form collects, third-party services such as Google Fonts and YouTube, retention and your rights.',
+    description: 'How ARMY Hub handles personal information: contact form data, Google AdSense advertising cookies, Google Tag Manager, third-party services, retention and your rights.',
     path: '/privacy', body, jsonld: [crumbs(ctx, 'Privacy Policy', '/privacy')]
   };
 }
