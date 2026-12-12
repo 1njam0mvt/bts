@@ -135,6 +135,7 @@ function layout(ctx, page) {
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="msvalidate.01" content="1545E47A6B145F28F5BCD1CD76F2664D">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(page.title)}</title>
 <meta name="description" content="${esc(page.description)}">
