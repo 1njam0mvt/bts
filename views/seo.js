@@ -60,4 +60,4 @@ function guide(key) {
   };
 }
 
-module.exports = { army: guide('army'), india: guide('india'), usa: guide('usa'), faqBlock, faqLd };
+module.exports = { army: guide('army'), india: guide('india'), usa: guide('usa'), comeback: guide('comeback'), fandom: guide('fandom'), merch: guide('merch'), songs: guide('songs'), faqBlock, faqLd };

@@ -151,7 +151,7 @@ function memberDialog(m, i) {
         <button class="icon-btn" type="button" data-close aria-label="Close profile"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
       </div>
       <p class="mt-5">${esc(m.bio)}</p>
-      <dl class="facts mt-5"><div><dt class="label">Born</dt><dd>${esc(m.born)}</dd></div><div><dt class="label">From</dt><dd>${esc(m.from)}</dd></div></dl>
+      <dl class="facts mt-5"><div><dt class="label">Born</dt><dd>${esc(m.born)}</dd></div><div><dt class="label">From</dt><dd>${esc(m.from)}</dd></div><div><dt class="label">Height</dt><dd>${esc(m.height)}</dd></div><div><dt class="label">Line</dt><dd>${esc(m.line)}</dd></div><div style="grid-column:1/-1"><dt class="label">MBTI</dt><dd>${esc(m.mbti)}</dd></div></dl>
       <p class="label mt-6" style="color:var(--violet-hi)">Solo music</p>
       <ul class="solo mt-2">${m.solo.map(([t, y, k]) => `<li><span>${esc(t)}</span><span class="label" style="color:var(--muted)">${esc(y)} &middot; ${esc(k)}</span></li>`).join('')}</ul>
       <div class="mdlg-nav">
@@ -292,11 +292,15 @@ ${letters.section(db)}
     <div class="min-w-0">
       <p class="label" style="color:var(--violet-hi)">BTS ARMY Hub</p>
       <h2 class="section-title mt-2">The unofficial hub for BTS ARMY, wherever you are</h2>
-      <p class="mt-4 max-w-xl" style="color:var(--muted)">BTS ARMY Hub is a fan-made place for Indian BTS ARMY, US BTS ARMY and ARMY everywhere to browse the members, albums, photos, videos and fan letters. It is not official and not affiliated with BTS or BIGHIT MUSIC.</p>
+      <p class="mt-4 max-w-xl" style="color:var(--muted)">BTS ARMY Hub is a fan-made place for Indian BTS ARMY, US BTS ARMY and ARMY everywhere to browse the members, albums, photos, videos and fan letters. Guides cover the 2026 ARIRANG comeback, fandom words like borahae and OT7, merch such as the ARMY Bomb and BT21, and the songs behind the memes. It is not official and not affiliated with BTS or BIGHIT MUSIC.</p>
       <ul class="mt-6 grid gap-2">
         <li><a class="link" href="/what-is-bts-army">What is BTS ARMY? Meaning and how to join</a></li>
         <li><a class="link" href="/bts-army-india">BTS ARMY India: guide for Indian ARMY</a></li>
         <li><a class="link" href="/bts-army-usa">US BTS ARMY: guide for ARMY in the United States</a></li>
+        <li><a class="link" href="/bts-comeback-2026">BTS comeback 2026: ARIRANG and the world tour</a></li>
+        <li><a class="link" href="/bts-army-fandom-guide">Borahae, OT7 and fandom words explained</a></li>
+        <li><a class="link" href="/bts-merch-guide">BTS merch guide: ARMY Bomb, BT21 and safe buying</a></li>
+        <li><a class="link" href="/bts-songs-guide">BTS songs guide: albums in order and song meanings</a></li>
         <li><a class="link" href="/tour">Tour safety: avoid ticket scams</a></li>
       </ul>
     </div>
@@ -333,7 +337,7 @@ ${MEMBERS.map(memberDialog).join('')}
       '@context': 'https://schema.org', '@type': 'Organization', '@id': base + '/#organization', name: s.siteName, alternateName: seo.BRAND_NAMES.filter((n) => n !== s.siteName), url: base + '/',
       logo: { '@type': 'ImageObject', url: base + '/icon-512.png', width: 512, height: 512 }, image: base + '/icon-512.png',
       description: 'An unofficial, fan-made website for BTS ARMY. Not affiliated with BTS, BIGHIT MUSIC or HYBE.',
-      slogan: 'The unofficial fan hub for ARMY', knowsAbout: ['BTS', 'BTS ARMY', 'Indian BTS ARMY', 'US BTS ARMY', 'K-pop'],
+      slogan: 'The unofficial fan hub for ARMY', knowsAbout: ['BTS', 'BTS ARMY', 'Bangtan Sonyeondan', 'Indian BTS ARMY', 'US BTS ARMY', 'K-pop', 'ARIRANG', 'Borahae', 'ARMY Bomb', 'BT21', 'TinyTAN', 'Run BTS', 'Weverse Shop'],
       ...(s.contactEmail ? { email: s.contactEmail } : {}), ...(s.operatorName ? { founder: { '@type': 'Person', name: s.operatorName } } : {}),
       contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', url: base + '/contact', availableLanguage: ['en'] }
     },
