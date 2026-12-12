@@ -191,6 +191,12 @@ function layout(ctx, page) {
 <link rel="stylesheet" href="${asset('/css/modules.css')}">
 ${pre}
 ${ld}
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WPD4LFPM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 </head>
 <body id="top">
 ${header({ s, q: ctx.q })}
