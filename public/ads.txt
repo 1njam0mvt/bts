@@ -1,6 +1,1 @@
-# ads.txt — Authorized Digital Sellers (IAB Tech Lab spec)
-# Serves at https://your-domain/ads.txt (must be at the site root).
-# Replace pub-0000 with your AdSense publisher ID (found in
-# AdSense > Account > Settings > Account information), then remove this note.
-# Format: <ad network domain>, <publisher ID>, <DIRECT/RESELLER>, <cert authority ID>
-google.com, pub-0000, DIRECT, f08c47fec0942fa0
+google.com, pub-7898637148411541, DIRECT, f08c47fec0942fa0

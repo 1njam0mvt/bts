@@ -57,13 +57,13 @@ app.use(helmet({
     useDefaults: false,
     directives: {
       defaultSrc: ["'self'"],
-      scriptSrc: ["'self'", 'https://www.youtube.com', 'https://www.googletagmanager.com'],   // youtube.com: the music tray loads the YouTube player API, only after a visitor presses play; googletagmanager: GTM/gtag analytics
+      scriptSrc: ["'self'", 'https://www.youtube.com', 'https://www.googletagmanager.com', 'https://pagead2.googlesyndication.com', 'https://googleads.g.doubleclick.net', 'https://tpc.googlesyndication.com'],   // youtube.com: the music tray loads the YouTube player API, only after a visitor presses play; googletagmanager: GTM/gtag analytics
       styleSrc: ["'self'", 'https://fonts.googleapis.com'],
       styleSrcAttr: ["'unsafe-inline'"],
       fontSrc: ['https://fonts.gstatic.com'],
-      imgSrc: ["'self'", 'data:', 'https://i.ytimg.com'],
-      frameSrc: ['https://www.youtube-nocookie.com'],
-      connectSrc: ["'self'", 'https://www.google-analytics.com', 'https://analytics.google.com', 'https://www.googletagmanager.com'],
+      imgSrc: ["'self'", 'data:', 'https://i.ytimg.com', 'https://tpc.googlesyndication.com', 'https://pagead2.googlesyndication.com', 'https://googleads.g.doubleclick.net'],
+      frameSrc: ['https://www.youtube-nocookie.com', 'https://googleads.g.doubleclick.net', 'https://tpc.googlesyndication.com'],
+      connectSrc: ["'self'", 'https://www.google-analytics.com', 'https://analytics.google.com', 'https://www.googletagmanager.com', 'https://pagead2.googlesyndication.com', 'https://googleads.g.doubleclick.net', 'https://tpc.googlesyndication.com'],
       objectSrc: ["'none'"],
       baseUri: ["'self'"],
       formAction: ["'self'"],

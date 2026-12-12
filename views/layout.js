@@ -191,6 +191,7 @@ function layout(ctx, page) {
 <link rel="stylesheet" href="${asset('/css/modules.css')}">
 ${pre}
 ${ld}
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7898637148411541" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WPD4LFPM"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
